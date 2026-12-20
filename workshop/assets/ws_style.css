@@ -1,0 +1,172 @@
+/* ========== Body ========== */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f1fb;
+  }
+  
+  /* ========== Topbar ========== */
+  .topbar {
+    background-color: white;
+    height: 52px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1050;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* ========== Sidebar ========== */
+  .sidebar {
+    background-color: white;
+    width: 220px;
+    min-height: 100vh;
+    padding: 1rem 0.75rem;
+    transition: width 0.3s ease;
+    overflow-x: hidden;
+    position: fixed;
+    top: 52px;
+    left: 0;
+    z-index: 1020;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .sidebar.collapsed {
+    width: 72px;
+  }
+  
+  .sidebar .nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    color: #333;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: 10px 12px;
+    white-space: nowrap;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  .sidebar .nav-link:hover {
+    /*background-color: #ddcbfd; */
+    color: #6f42c1;
+
+  }
+ 
+  .sidebar .active{
+    background-color: #e0d7f1;
+    color: #6f42c1;
+  }
+
+  
+  .sidebar .nav-link span {
+    transition: opacity 0.3s ease;
+  }
+  
+  .sidebar.collapsed .nav-link span {
+    opacity: 0;
+    width: 0;
+    overflow: hidden;
+  }
+  
+  .sidebar .nav-bottom {
+    margin-top: auto;
+  }
+  
+  /* ========== Main Content (Restored padding) ========== */
+  
+.main-content {
+    margin-top: 32px;
+    margin-left: 220px;
+    padding: 2rem;
+    transition: margin-left 0.3s ease;
+    background-color: #f4f1fb;
+    min-height: 100vh;
+  }
+  
+  .main-content.collapsed {
+    margin-left: 72px;
+  }
+  
+  /* Stat Cards */
+  .card-box {
+    border-radius: 16px;
+    background-color: #ffffff;
+    padding: 1.5rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+  }
+  
+  
+/* Recent Messages Container */
+.table-box {
+    border-radius: 16px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+  }
+  
+  /* ========== Admin Dropdown ========== */
+  .admin-dropdown .dropdown-menu {
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 0.5rem 0;
+    min-width: 180px;
+  }
+  
+  .admin-dropdown .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0.6rem 1.2rem;
+  }
+
+  /*========== Customer Listing ============*/
+
+  /* === Contact Page Specific === */
+.search-box .search-input {
+  border-radius: 8px 0 0 8px;
+  padding: 0.6rem 1rem;
+  background-color: #f9f9fb;
+  border: none;
+}
+
+.search-box .search-btn {
+  border-radius: 0 8px 8px 0;
+  background-color: #f9f9fb;
+  border: none;
+}
+
+.contacts-box {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+.contact-card {
+  border: 1px solid #f1f1f1;
+  transition: all 0.2s ease;
+}
+
+.contact-card:hover {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.initial-box {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+}
+
+.bg-soft-blue { background-color: #9ed7e2; }
+.bg-soft-purple { background-color: #e2d9f3; }
+.bg-soft-orange { background-color: #ffd8b0; }
+.bg-soft-pink { background-color: #f6b5b5; }
+.bg-soft-grey { background-color: #b0bdc9; }

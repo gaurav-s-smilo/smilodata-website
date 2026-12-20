@@ -1,0 +1,12 @@
+# robots.txt for https://smilodata.com/
+
+# Allow all crawlers access to everything
+User-agent: *
+
+# Disallow internal or sensitive directories (optional, example only)
+# Disallow: /admin/
+# Disallow: /private/
+# Disallow: /cgi-bin/
+
+# Specify the location of your sitemap
+Sitemap: https://smilodata.com/sitemap.xml
