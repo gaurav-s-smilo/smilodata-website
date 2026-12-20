@@ -5,7 +5,7 @@ Options +FollowSymlinks
 RewriteCond %{REQUEST_URI} !\.(jpg|jpeg|png|gif|css|js|svg|webp|ico|woff2?|ttf|eot|otf|pdf)$ [NC]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.+[^/])$ /$1/ [R=301,L]
+RewriteRule ^(.+[^/])$ $1/ [R=301,L]
 
 # Internal rewrites – keeps pretty URL in browser
 RewriteRule ^services/data-engineering/?$ data-engineering.php [L]
@@ -18,14 +18,14 @@ RewriteRule ^services/data-science/?$ data-science.php [L]
 RewriteRule ^services/generative-and-agentic-ai/?$ generative-and-agentic-ai.php [L] 
 
 
-RewriteRule ^contact-us/?$ /contact-us.php?package=$1&%{QUERY_STRING}
-RewriteRule ^send-contact/?$ /send-contact.php?package=$1&%{QUERY_STRING}
-RewriteRule ^about-us/?$ /about-us.php?package=$1&%{QUERY_STRING}
-RewriteRule ^services/?$ /services_list.php?package=$1&%{QUERY_STRING}
-RewriteRule ^industries/?$ /industry_list.php?package=$1&%{QUERY_STRING}
-RewriteRule ^terms-of-service/?$ /terms-of-service.php?package=$1&%{QUERY_STRING}
-RewriteRule ^privacy-policy/?$ /privacy-policy.php?package=$1&%{QUERY_STRING}
-RewriteRule ^site-map/?$ /site-map.php?package=$1&%{QUERY_STRING}
+RewriteRule ^contact-us/?$ contact-us.php [L]
+RewriteRule ^send-contact/?$ send-contact.php [L]
+RewriteRule ^about-us/?$ about-us.php [L]
+RewriteRule ^services/?$ services_list.php [L]
+RewriteRule ^industries/?$ industry_list.php [L]
+RewriteRule ^terms-of-service/?$ terms-of-service.php [L]
+RewriteRule ^privacy-policy/?$ privacy-policy.php [L]
+RewriteRule ^site-map/?$ site-map.php [L]
 
 
 

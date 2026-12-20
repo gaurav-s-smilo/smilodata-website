@@ -49,8 +49,23 @@ function getGlobals()
 		$tld = '';
 	}
 	define("SITE_HOST", $tld);
-	define("SITE_NAME", ucfirst(@$_SERVER['HTTP_HOST']));
-	define("SITE_URL", HOSTPREFIX . @$_SERVER['HTTP_HOST'] . "/");
+	$host = strtolower((string)($_SERVER['HTTP_HOST'] ?? $_SERVER['SERVER_NAME'] ?? 'localhost'));
+	$host = explode(':', $host, 2)[0];
+	$scriptName = str_replace('\\', '/', (string)($_SERVER['SCRIPT_NAME'] ?? ''));
+	$appDirectory = rtrim(str_replace('\\', '/', dirname($scriptName)), '/');
+
+	if ($host === 'smilodata.local') {
+		$appDirectory = '';
+	} elseif ($host !== 'localhost' && $host !== '127.0.0.1') {
+		$appDirectory = '';
+	} elseif ($appDirectory === '.' || $appDirectory === '') {
+		$appDirectory = '';
+	}
+
+	$baseUrl = HOSTPREFIX . $host . ($appDirectory === '' ? '/' : $appDirectory . '/');
+
+	define("SITE_NAME", ucfirst($host));
+	define("SITE_URL", $baseUrl);
 	define("FULL_URL", HOSTPREFIX . @$_SERVER['HTTP_HOST'] . @$_SERVER['REQUEST_URI']);
 
 	define("SITE_MAIL", "noreply@" . @$_SERVER['HTTP_HOST']);

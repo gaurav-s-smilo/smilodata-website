@@ -3,12 +3,9 @@
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Vendor JS Files -->
-  <!-- <script src="<?= ASSET_URL;?>vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <!-- <script src="<?= ASSET_URL;?>vendor/php-email-form/validate.js"></script> -->
-  <!-- <script src="<?= ASSET_URL;?>vendor/aos/aos.js"></script> -->
-  <!-- <script src="<?= ASSET_URL;?>vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="<?= ASSET_URL;?>vendor/glightbox/js/glightbox.min.js"></script>
   <script src="<?= ASSET_URL;?>vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="<?= ASSET_URL;?>vendor/purecounter/purecounter_vanilla.js"></script> --> 
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
 
   <!-- Main JS File -->

@@ -26,12 +26,26 @@ loadLocalEnv(dirname(__DIR__) . DIRECTORY_SEPARATOR . '.env');
 
 // Detect environment based on server name or IP
 $serverHost = $_SERVER['HTTP_HOST'] ?? $_SERVER['SERVER_NAME'] ?? '';
+if (strpos($serverHost, ':') !== false) {
+	$serverHost = explode(':', $serverHost, 2)[0];
+}
 
 // You can also check against IPs like 127.0.0.1 or localhost explicitly
 if ($serverHost === 'localhost' || $serverHost === '127.0.0.1' || $serverHost === 'smilodata.local') {
     // Local environment
-    define("SITE_NAME", 'http://smilodata.local/');
-    define("SITE_URL", 'http://smilodata.local/');
+    $scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+    if ($serverHost === 'smilodata.local') {
+        $appDirectory = '';
+    } else {
+        $scriptName = str_replace('\\', '/', (string)($_SERVER['SCRIPT_NAME'] ?? ''));
+        $appDirectory = rtrim(str_replace('\\', '/', dirname($scriptName)), '/');
+        if ($appDirectory === '.' || $appDirectory === '/') {
+            $appDirectory = '';
+        }
+    }
+    $baseUrl = $scheme . '://' . $serverHost . ($appDirectory === '' ? '/' : $appDirectory . '/');
+    define("SITE_NAME", $serverHost);
+    define("SITE_URL", $baseUrl);
 
 	$host = 'localhost';
 	$db   = 'dbr_smilo_2025';
