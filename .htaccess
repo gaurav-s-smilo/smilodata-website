@@ -26,6 +26,7 @@ RewriteRule ^industries/?$ industry_list.php [L]
 RewriteRule ^terms-of-service/?$ terms-of-service.php [L]
 RewriteRule ^privacy-policy/?$ privacy-policy.php [L]
 RewriteRule ^site-map/?$ site-map.php [L]
+RewriteRule ^client-review/?$ client-review.php [L]
 
 
 

@@ -7,11 +7,11 @@
 
     <div class="col-md-5" >
       <div class=" section-title" >
-          <h2>AI-Driven Data Engineering & Analytics for Business Growth</h2>
+          <h2>From Scattered Data to Confident, Data-Driven Decisions</h2>
     
       </div>
 
-      <p style="font-size: 18px;color: #6C6A70;">Specialize in integrating data engineering, data science, and analytics to tackle complex business challenges across various industries, including consumer goods, financial services, industrials, life sciences, and media.</p>
+      <p style="font-size: 18px;color: #6C6A70;">We combine data engineering, analytics, and applied AI to improve operations, uncover growth opportunities, reduce costs, and help teams act with confidence across complex industries.</p>
 
       <a href="<?= SITE_URL.'about-us' ?>" class="btn-blue w-50">Know More</a>
 

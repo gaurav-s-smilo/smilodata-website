@@ -217,7 +217,7 @@ $title1 = 'Data Science';
                                             <p class="mt-4" style="font-size:14px">Harness the power of Artificial Intelligence with clarity and control. SmiloData helps
                                             organizations democratize AI by identifying high-impact opportunities, ensuring
                                             responsible deployment, and building ML systems that are scalable, explainable, and
-                                            business-aligned..</p>
+                                            business-aligned.</p>
                                         </div>
                                     </div>
                                 </div>

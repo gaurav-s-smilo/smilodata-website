@@ -1,7 +1,7 @@
 <?php
 require_once(__DIR__ .'/core/main-core.php'); 
 
-$page_name = 'Data Analysis';
+$page_name = 'Data Analytics';
 $meta = array(
     'title' => 'SmiloData - AI-Driven Data Engineering & Analytics for Business Growth',
     'description' => 'SmiloData is a leading data engineering and analytics company that specializes in integrating data engineering, data science, and analytics to tackle complex business challenges across various industries.',
@@ -9,9 +9,9 @@ $meta = array(
     'author' => 'SmiloData'
 );
 $pageUrl="https://$_SERVER[HTTP_HOST]$_SERVER[REQUEST_URI]";
-$serviceType = 'Data Analysis'; // <-- You can set this dynamically based on context
-$nav_title="Data Analysis";
-$title1 = 'Data Analysis';
+$serviceType = 'Data Analytics'; // <-- You can set this dynamically based on context
+$nav_title="Data Analytics";
+$title1 = 'Data Analytics';
 ?>
  
 
@@ -44,7 +44,7 @@ $title1 = 'Data Analysis';
             </div>
             <div class="row justify-content-start my-5">
                 <div class="col-lg-5 py-5">
-                    <h2>Data Analysis</h2>
+                    <h2>Data Analytics</h2>
                     <h3>The Engine Room of Modern Data-Driven Enterprises</h3>
                     <p class="mt-md-3 mt-5">Embark on the journey of digital transformation with data analysis rooted in excellence</p>
                     
@@ -91,7 +91,7 @@ $title1 = 'Data Analysis';
                         <div class="col-md-3">
                             <div class="card border-0 shadow-sm p-4  rounded-4" >
                                 <h2 class="h4" style="height:80px;">Prescriptive Analytics</h2>
-                                <p>AMove from insight to action. Prescriptive analytics applies advanced algorithms and
+                                <p>Move from insight to action. Prescriptive analytics applies advanced algorithms and
                                 decision models to suggest optimal next steps—helping you fine-tune strategies,
                                 minimize risk, and achieve better outcomes with confidence.</p>
                             </div>
@@ -225,7 +225,7 @@ $title1 = 'Data Analysis';
                                             <p class="mt-4" style="font-size:14px">Harness the power of Artificial Intelligence with clarity and control. SmiloData helps
                                             organizations democratize AI by identifying high-impact opportunities, ensuring
                                             responsible deployment, and building ML systems that are scalable, explainable, and
-                                            business-aligned..</p>
+                                            business-aligned.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -306,7 +306,7 @@ $title1 = 'Data Analysis';
                         <img src="<?= ASSET_URL;?>img/dec3.jpg" class="w-100"/>
                             <div class="content py-4">
                                 <h4>Monetize your data with AI-powered insights</h4>
-                                <p style="font-size:14px;">Leverage advanced analytics and AI/ML models to turn raw data into actionable insights, create new revenue streams, streamline operations, and gain a sustainable competitive edge..</p>
+                                <p style="font-size:14px;">Leverage advanced analytics and AI/ML models to turn raw data into actionable insights, create new revenue streams, streamline operations, and gain a sustainable competitive edge.</p>
 
                             
                             </div>

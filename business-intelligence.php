@@ -74,7 +74,7 @@ $title1 = 'Business Intelligence';
                         <div class="col-md-4">
                             <div class="card border-0 shadow-sm p-4  rounded-4"  >
                                 <h2 class="h4" style="height:80px;">Performance Management</h2>
-                                <p>GReal-time KPIs, crystal-clear visibility. Power BI drives our performance management
+                                <p>Real-time KPIs, crystal-clear visibility. Power BI drives our performance management
                                 systems, offering live tracking of the metrics that matter most. From department-level
                                 outcomes to company-wide progress, we turn numbers into narratives—and action.</p>
                             </div>
@@ -82,7 +82,7 @@ $title1 = 'Business Intelligence';
                         <div class="col-md-4">
                             <div class="card border-0 shadow-sm p-4  rounded-4" >
                                 <h2 class="h4" style="height:80px;">Dashboards That Do More</h2>
-                                <p>AForget static charts. Our Power BI dashboards are interactive, intuitive, and built for
+                                <p>Forget static charts. Our Power BI dashboards are interactive, intuitive, and built for
                                 decision-makers. Designed for clarity and speed, they bring your data to life—so
                                 stakeholders can spot trends, dive deep, and move faster with confidence.</p>
                             </div>

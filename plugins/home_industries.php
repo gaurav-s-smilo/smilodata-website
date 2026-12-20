@@ -17,7 +17,7 @@
                   <li class="tab active" onclick="openTab(event, 'tab1')">Healthcare</li>
                   <li class="tab " onclick="openTab(event, 'tab2')">Tourism</li>
                   <li class="tab" onclick="openTab(event, 'tab3')">Automobile</li>
-                  <li class="tab" onclick="openTab(event, 'tab4')">Automative Manufacturing</li>
+                  <li class="tab" onclick="openTab(event, 'tab4')">Automotive Manufacturing</li>
                   <li class="tab" onclick="openTab(event, 'tab5')">Real Estate</li>
                   <li class="tab" onclick="openTab(event, 'tab6')">Information Technology</li>
                   <li class="tab" onclick="openTab(event, 'tab7')">Banking and Finance</li>

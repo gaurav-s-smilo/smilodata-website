@@ -10,7 +10,8 @@
           <a href="https://www.facebook.com/profile.php?id=61576927281939" target="_blank"><i class="bi bi-facebook"></i></a>
         </div>
         <div>
-          <i class="bi bi-geo-alt-fill me-2"></i>Bangalore, INDIA
+          <div><i class="bi bi-geo-alt-fill me-2"></i><strong>Hosur, India</strong><br><span>[Insert Full Hosur Office Address]</span></div>
+          <div><i class="bi bi-geo-alt-fill me-2"></i><strong>United Kingdom</strong><br><span>[Insert Full UK Office Address]</span></div>
         </div>
       </div>
 

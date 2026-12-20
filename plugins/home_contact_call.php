@@ -4,7 +4,7 @@
       <div class="connect-section1">
         <div class="row align-items-center">
           <div class="col-md-8">
-            <h2>Start Today, Transform<br> Future with Data-Driven <br>Decisions</h2>
+            <h2>Transform Your Business<br> with Data-Driven<br> Decisions</h2>
           </div>
           <div class="col-md-4 text-md-end text-center mt-3 mt-md-0">
             <a href="<?= SITE_URL.'contact-us/'; ?>" class="btn-white mt-3" style="margin-left: 40px;">Contact Us</a>

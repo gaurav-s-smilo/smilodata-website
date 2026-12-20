@@ -61,7 +61,7 @@ $nav_title = "services";
                 <img src="<?= ASSET_URL;?>img/new/special7.png" class="w-100"/>
                  <div class="content py-4 px-4" style="background: rgba(255,255,255,0)!important">
                     <h4>Generative & Agentic A.I</h4>
-                    <p>We helps businesses harness Generative AI to boost innovation, efficiency, and personalized content at scale.</p>
+                    <p>We help businesses harness Generative AI to automate work, improve customer experiences, and accelerate innovation.</p>
  
                 </div>
             </div></a>
@@ -251,7 +251,7 @@ $nav_title = "services";
                         <ul>
                             <li>Applies statistical analysis, machine learning, and algorithms to extract actionable insights from large datasets.</li>
                             <li>Transforms raw data into structured formats suitable for modeling, prediction, and analysis.</li>
-                            <li>evelops predictive models, identifies trends, and uncovers hidden patterns using both supervised and unsupervised learning techniques.</li>
+                            <li>Develops predictive models, identifies trends, and uncovers hidden patterns using both supervised and unsupervised learning techniques.</li>
                             <li>Uses advanced visualization tools to present findings and support data-driven decision-making across business units.</li>
                             <li>Leverages AI and deep learning to enhance decision-making in areas like natural language processing, computer vision, and recommendation systems.</li>
 
@@ -343,7 +343,7 @@ $nav_title = "services";
                 <div class="connect-section1">
                 <div class="row align-items-center">
                     <div class="col-md-8">
-                    <h2>Start Today, Transform<br> Future with Data-Driven <br>Decisions</h2>
+                    <h2>Transform Your Business<br> with Data-Driven<br> Decisions</h2>
                     </div>
                     <div class="col-md-4 text-md-end text-center mt-3 mt-md-0">
                     <a href="<?= SITE_URL.'contact-us/'; ?>" class="btn-white mt-3 " style="margin-let: 40px;" >Contact Us</a>

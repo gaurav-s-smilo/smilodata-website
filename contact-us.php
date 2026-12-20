@@ -57,7 +57,7 @@ $module = 'Contact form';
               <p class="mt-3 mb-5">and discuss possible collaboration to shape a future together.</p>
               <div class="mt_5">
                 <p class="infor"><i class="bi bi-telephone-fill me-2"></i>91-9361340497</p>
-                <p class="infor"><i class="bi bi-envelope-fill me-2"></i>Contact@smilodata.com</p>
+                <p class="infor"><i class="bi bi-envelope-fill me-2"></i>contact@smilodata.com</p>
               </div>
             </div>
           </div>
@@ -143,29 +143,25 @@ $module = 'Contact form';
         <div>
           <h2 class="mb-4" style="color: #2D087A;">Reach Out To Us</h2>
           <h5 style="color: #5628B4;">
-            <i class="bi bi-geo-alt-fill me-2"></i>Bengaluru, Karnataka
+            <i class="bi bi-geo-alt-fill me-2"></i>Hosur, India
           </h5>
-          <p>Smilo Data Consulting Services PVT. LTD<br>No. 749/2, K No 59/3, Chamundeshwari Block 1<br>Electronic City,<br>Bengaluru, Karnataka 560068</p>
-          <a href="https://www.google.com/maps?q=12.8428223,77.6388602&z=17&hl=en" target="_blank"><small>View on Google Maps</small></a>
+          <p>Smilo Data Consulting Services PVT. LTD<br><strong>[Insert Full Hosur Office Address]</strong></p>
+          <a href="#" target="_blank" rel="noopener noreferrer"><small>[Insert Hosur Google Maps Link]</small></a>
           <br><br>
           <h5 style="color: #5628B4;">
-            <i class="bi bi-geo-alt-fill me-2"></i>Hosur, Tamil Nadu
+            <i class="bi bi-geo-alt-fill me-2"></i>United Kingdom
           </h5>
-          <p>Smilo Data Consulting Services PVT. LTD<br>Plot no 103, Avalapalli Housing Board,<br>Near Karur Vysya bank,<br>Bagalur road Hosur,<br>Tamil Nadu - 635109</p>
-          <a href="https://www.google.com/maps?q=12.7442491,77.8359959&z=17&hl=en" target="_blank"><small>View on Google Maps</small></a>
+          <p>SmiloData<br><strong>[Insert Full UK Office Address]</strong></p>
+          <a href="#" target="_blank" rel="noopener noreferrer"><small>[Insert UK Google Maps Link]</small></a>
         </div>
       </div>
       <div class="col-md-6">
-        <div class="map-container">
-          <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3890.0070257610123!2d77.63628527507421!3d12.842822287460828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDUwJzM0LjIiTiA3N8KwMzgnMTkuOSJF!5e0!3m2!1sen!2sin!4v1748345702281!5m2!1sen!2sin" 
-            width="100%" 
-            height="600" 
-            style="border:0;" 
-            allowfullscreen="" 
-            loading="lazy" 
-            referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
+        <div class="map-container d-flex align-items-center justify-content-center rounded-4" style="min-height:600px;background:#F2ECFF;border:1px dashed #7336F1;">
+          <div class="text-center p-4">
+            <i class="bi bi-map" style="font-size:48px;color:#7336F1;"></i>
+            <h4 class="mt-3">Office Map Embed</h4>
+            <p class="mb-0"><strong>[Insert Hosur and UK Google Maps Embed URLs]</strong></p>
+          </div>
         </div>
       </div>
     </div>

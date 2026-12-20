@@ -9,8 +9,9 @@
           <a href="https://www.linkedin.com/company/smilodataconsulting/" target="_blank" ><i class="bi bi-linkedin"></i></a>
           <a href="https://www.facebook.com/profile.php?id=61576927281939" target="_blank"><i class="bi bi-facebook" ></i></a>
         </div>
-        <div>
-          <i class="bi bi-geo-alt-fill me-2"></i>Bangalore, INDIA
+        <div class="footer-offices">
+          <div class="mb-2"><i class="bi bi-geo-alt-fill me-2"></i><strong>Hosur, India</strong><br><span>[Insert Full Hosur Office Address]</span></div>
+          <div><i class="bi bi-geo-alt-fill me-2"></i><strong>United Kingdom</strong><br><span>[Insert Full UK Office Address]</span></div>
         </div>
       </div>
 

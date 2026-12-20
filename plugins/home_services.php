@@ -16,7 +16,7 @@
                 <img src="<?= ASSET_URL;?>img/new/special7.png" class="w-100"/>
                  <div class="content py-4 px-4" style="background: rgba(255,255,255,0)!important">
                     <h4>Generative & Agentic A.I</h4>
-                    <p>We helps businesses harness Generative AI to boost innovation, efficiency, and personalized content at scale.</p>
+                    <p>We help businesses harness Generative AI to automate work, improve customer experiences, and accelerate innovation.</p>
  
                 </div>
             </div></a>
@@ -60,7 +60,7 @@
             <a href="<?= SITE_URL;?>services/data-analysis/"> <div class="feature-box p-2 ">
                 <img src="<?= ASSET_URL;?>img/new/special2.png" class="w-100"/>
                  <div class="content py-4 px-4" style="background: rgba(255,255,255,0)!important">
-                    <h4>Data Analysis</h4>
+                    <h4>Data Analytics</h4>
                     <p>Data is only as valuable as the insights it reveals. Our data analytics solutions uncover patterns, trends, and opportunities hidden in your data helping you make smarter, faster decisions. </p>
                     
                 </div>  
@@ -145,7 +145,7 @@
                   <div class="feature-box ">
                       <img src="<?= ASSET_URL;?>img/new/special2.png" class="w-100"/>
                       <div class="content py-4">
-                          <h4>Data Analysis</h4>
+                          <h4>Data Analytics</h4>
                           <p>ensures efficient data collection, processing, and organization, enabling accurate decision-making, analytics, and AI-driven insights for business growth.</p>
 
                           <a href="" class="arrow-circle mt-3"><i class="bi bi-arrow-right"></i></a>

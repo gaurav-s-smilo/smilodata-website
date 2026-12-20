@@ -131,7 +131,7 @@ $nav_title = "industries";
                                 <h2 class="head-title" style="color: #2D087A;font-size:64px;">78%</h2>
                                     <h4>of oil and gas companies utilize data to boost operational efficiency and safety</h4>
                                     <p>
-                                    Data analytics helps in predictive maintenance of equipment, optimizing drilling operations, and reducing environmental risks. Companies use seismic data and real- time sensor data to make informed exploration and production decisions.
+                                    Data analytics helps in predictive maintenance of equipment, optimizing drilling operations, and reducing environmental risks. Companies use seismic data and real-time sensor data to make informed exploration and production decisions.
                                     </p>
                                     
                                 </div>
@@ -296,7 +296,7 @@ $nav_title = "industries";
 
           <!-- Section Title -->
           <div class=" section-title text-center" >
-                <h2 >Equiped Across The Industry</h2>
+                <h2 >Equipped Across Industries</h2>
             </div><!-- End Section Title -->
 
             <div class="row gx-5 gy-3 ">
@@ -691,7 +691,7 @@ $nav_title = "industries";
                 <div class="connect-section1">
                 <div class="row align-items-center">
                     <div class="col-md-8">
-                    <h2>Start Today, Transform<br> Future with Data-Driven <br>Decisions</h2>
+                    <h2>Transform Your Business<br> with Data-Driven<br> Decisions</h2>
                     </div>
                     <div class="col-md-4 text-md-end text-center mt-3 mt-md-0">
                     <a href="<?= SITE_URL;?>contact-us/" class="btn connect-btn w-75 w-sm-100">Contact Us</a>

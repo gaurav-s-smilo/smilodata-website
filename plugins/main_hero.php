@@ -20,8 +20,8 @@
   <div class="container position-relative text-white py-5" style="z-index: 2;">
     <div class="row justify-content-start ">
       <div class="col-lg-6">
-        <h2 class="fw-bold">Empowering Your Decisions with Data’s Wisdom</h2>
-        <p>Accelerate Growth with Data-Driven Intelligence for Your Brand</p>
+        <h2 class="fw-bold">Turn Your Data into Faster Decisions and Measurable Growth</h2>
+        <p>SmiloData helps organizations modernize data, automate insights, and scale AI solutions that solve real business problems.</p>
       
           <a href="<?= SITE_URL; ?>#services" class="border-btn mt-3btn-big-border">Explore Services</a>
           <a href="<?= SITE_URL; ?>contact-us/" class="btn-white mt-3 " style="margin-let: 40px;">Contact Us</a>

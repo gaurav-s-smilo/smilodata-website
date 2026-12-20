@@ -56,7 +56,7 @@
                         </div>
                        <div class="content">
                          <h3>SmiloData has been a game-changer for our business</h3>
-                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth..</p>
+                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth.</p>
 
                          <h6 class="author mt-2">Deuan Shane</h6>
                          <p>VP Product @ Esnnco</p>
@@ -79,7 +79,7 @@
                         </div>
                        <div class="content">
                          <h3>SmiloData has been a game-changer for our business</h3>
-                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth..</p>
+                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth.</p>
 
                          <h6 class="author mt-2">Deuan Shane</h6>
                          <p>VP Product @ Esnnco</p>
@@ -102,7 +102,7 @@
                         </div>
                        <div class="content">
                          <h3>SmiloData has been a game-changer for our business</h3>
-                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth..</p>
+                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth.</p>
 
                          <h6 class="author mt-2">Deuan Shane</h6>
                          <p>VP Product @ Esnnco</p>

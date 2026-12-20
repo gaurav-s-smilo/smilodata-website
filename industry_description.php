@@ -638,7 +638,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                                     <img src="<?= ASSET_URL;?>img/service-2.png" class="" style="width:68px;height:68px;border-radius:8px;"/>
                                     <h5 class="fw-bold mt-3 text-dark" style="height: 60px;">Predictive Supply Chain</h5>
                                     <p class="" style="font-size:14px">Forecast inventory needs and prevent disruptions with end-to-end visibility.
-                                    Stay ahead with data-backed logistics and sourcing strategies..</p>
+                                    Stay ahead with data-backed logistics and sourcing strategies.</p>
                                 </div>
                             </div>
 
@@ -669,7 +669,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                                     <img src="<?= ASSET_URL;?>img/service-2.png" class="" style="width:68px;height:68px;border-radius:8px;"/>
                                     <h5 class="fw-bold mt-3 text-dark" style="height: 60px;">Property Intelligence Dashboards</h5>
                                     <p class="" style="font-size:14px">Analyze market trends, neighborhood growth, and buyer activity.
-                                    Deliver real-time property value insights to investors and agents..</p>
+                                    Deliver real-time property value insights to investors and agents.</p>
                                 </div>
                             </div>
 
@@ -732,7 +732,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                                     <img src="<?= ASSET_URL;?>img/service-2.png" class="" style="width:68px;height:68px;border-radius:8px;"/>
                                     <h5 class="fw-bold mt-3 text-dark" style="height: 60px;">Cybersecurity Analytics</h5>
                                     <p class=" " style="font-size:14px">Detect threats early with behavioral data and AI.
-                                    Strengthen digital resilience with real-time security intelligence..</p>
+                                    Strengthen digital resilience with real-time security intelligence.</p>
                                 </div>
                             </div>
 
@@ -754,7 +754,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                                     <img src="<?= ASSET_URL;?>img/service-2.png" class="" style="width:68px;height:68px;border-radius:8px;"/>
                                     <h5 class="fw-bold mt-3 text-dark" style="height: 60px;">Fraud Detection Systems</h5>
                                     <p class="" style="font-size:14px">Use real-time monitoring and anomaly detection to flag suspicious activity.
-                                    Protect customer accounts and maintain trust with AI-powered defense..</p>
+                                    Protect customer accounts and maintain trust with AI-powered defense.</p>
                                 </div>
                             </div>
 
@@ -1286,7 +1286,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                                         <div class="content py-4 ">
                                             <h4>Increase Conversions with Personalized Shopping</h4>
                                             <p style="font-size:14px;">ATrack online behavior and tailor recommendations at every step.
-                                            Drive higher cart values with AI-driven cross-sells and upsells..</p>
+                                            Drive higher cart values with AI-driven cross-sells and upsells.</p>
 
                                         </div>
                                     </div>
@@ -2115,7 +2115,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                         </div>
                        <div class="content">
                          <h3>SmiloData has been a game-changer for our business</h3>
-                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth..</p>
+                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth.</p>
 
                          <h6 class="author mt-2">Deuan Shane</h6>
                          <p>VP Product @ Esnnco</p>
@@ -2138,7 +2138,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                         </div>
                        <div class="content">
                          <h3>SmiloData has been a game-changer for our business</h3>
-                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth..</p>
+                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth.</p>
 
                          <h6 class="author mt-2">Deuan Shane</h6>
                          <p>VP Product @ Esnnco</p>
@@ -2161,7 +2161,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                         </div>
                        <div class="content">
                          <h3>SmiloData has been a game-changer for our business</h3>
-                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth..</p>
+                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth.</p>
 
                          <h6 class="author mt-2">Deuan Shane</h6>
                          <p>VP Product @ Esnnco</p>

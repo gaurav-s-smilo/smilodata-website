@@ -283,27 +283,34 @@ $nav_title = "about-us";
                         <a href="https://www.linkedin.com/in/amarnath-mathavan-35836411a" class="link-bg" target="_blank" ><i class="fab fa-linkedin-in" style="font-size:18px;"></i></a>
                     </div>
                     <h5>Amar</h5>
-                    <p>Chief Technology Officer</p>
                 </div>
-              
-                    <div class="custom_grid d-flex flex-column gap-3">
-                        <div class="position-relative">
-                            <img src="<?= ASSET_URL;?>img/team/gogul.png" class="w-100" />
-                            <a href="https://www.linkedin.com/in/gogulakrishnan-ilangovan" class="link-bg" target="_blank"><i class="fab fa-linkedin-in" style="font-size:18px;"></i></a>
-                        </div>
-                        <h5>Gogul</h5>
-                        <p>Sales Head</p>
+
+                <div class="custom_grid d-flex flex-column gap-3">
+                    <div class="position-relative"><img src="<?= ASSET_URL;?>img/team/team1.png" class="w-100" /></div>
+                    <h5>Rajesh</h5>
+                    <p>Founder &amp; Managing Director</p>
+                </div>
+
+                <div class="custom_grid d-flex flex-column gap-3">
+                    <div class="position-relative">
+                        <img src="<?= ASSET_URL;?>img/team/ritima.png" class="w-100" />
+                        <a href="https://www.linkedin.com/in/rimita-kumar-b4124b34b/" class="link-bg" target="_blank"><i class="fab fa-linkedin-in" style="font-size:18px;"></i></a>
                     </div>
-         
-               
-                    <div class="custom_grid d-flex flex-column gap-3">
-                        <div class="position-relative">
-                            <img src="<?= ASSET_URL;?>img/team/ritima.png" class="w-100" />
-                            <a href="https://www.linkedin.com/in/rimita-kumar-b4124b34b/" class="link-bg" target="_blank"><i class="fab fa-linkedin-in" style="font-size:18px;"></i></a>
-                        </div>
-                        <h5>Rimita</h5>
-                        <p>HR Manager</p>
-                    </div>
+                    <h5>Rimita</h5>
+                    <p>Director &amp; HR Manager</p>
+                </div>
+
+                <div class="custom_grid d-flex flex-column gap-3">
+                    <div class="position-relative"><img src="<?= ASSET_URL;?>img/team/team1.png" class="w-100" /></div>
+                    <h5>Pavan</h5>
+                    <p>Business Development Manager</p>
+                </div>
+
+                <div class="custom_grid d-flex flex-column gap-3">
+                    <div class="position-relative"><img src="<?= ASSET_URL;?>img/team/team1.png" class="w-100" /></div>
+                    <h5>Ravichandran</h5>
+                    <p>Strategic Advisor</p>
+                </div>
                              
             </div>
 
@@ -333,7 +340,7 @@ $nav_title = "about-us";
             <div class="connect-section1">
               <div class="row align-items-center">
                 <div class="col-md-8">
-                  <h2>Start Today, Transform<br> Future with Data-Driven <br>Decisions</h2>
+                  <h2>Transform Your Business<br> with Data-Driven<br> Decisions</h2>
                 </div>
                 <div class="col-md-4 text-md-end text-center mt-3 mt-md-0">
                   <a href="<?= SITE_URL.'contact-us/'; ?>" class="btn-white mt-3 " style="margin-let: 40px;" >Contact Us</a>

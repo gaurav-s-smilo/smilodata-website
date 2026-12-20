@@ -139,7 +139,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                         <div class="col-md-3">
                             <div class="card border-0 shadow-sm p-4  rounded-4" >
                                 <h2 class="h4" style="height:80px;">Prescriptive Analytics</h2>
-                                <p>AMove from insight to action. Prescriptive analytics applies advanced algorithms and
+                                <p>Move from insight to action. Prescriptive analytics applies advanced algorithms and
                                 decision models to suggest optimal next steps—helping you fine-tune strategies,
                                 minimize risk, and achieve better outcomes with confidence.</p>
                             </div>
@@ -207,7 +207,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                         <div class="col-md-4">
                             <div class="card border-0 shadow-sm p-4  rounded-4"  >
                                 <h2 class="h4" style="height:80px;">Performance Management</h2>
-                                <p>GReal-time KPIs, crystal-clear visibility. Power BI drives our performance management
+                                <p>Real-time KPIs, crystal-clear visibility. Power BI drives our performance management
                                 systems, offering live tracking of the metrics that matter most. From department-level
                                 outcomes to company-wide progress, we turn numbers into narratives—and action.</p>
                             </div>
@@ -215,7 +215,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                         <div class="col-md-4">
                             <div class="card border-0 shadow-sm p-4  rounded-4" >
                                 <h2 class="h4" style="height:80px;">Dashboards That Do More</h2>
-                                <p>AForget static charts. Our Power BI dashboards are interactive, intuitive, and built for
+                                <p>Forget static charts. Our Power BI dashboards are interactive, intuitive, and built for
                                 decision-makers. Designed for clarity and speed, they bring your data to life—so
                                 stakeholders can spot trends, dive deep, and move faster with confidence.</p>
                             </div>
@@ -593,7 +593,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                                             <p class="mt-4" style="font-size:14px">Harness the power of Artificial Intelligence with clarity and control. SmiloData helps
                                             organizations democratize AI by identifying high-impact opportunities, ensuring
                                             responsible deployment, and building ML systems that are scalable, explainable, and
-                                            business-aligned..</p>
+                                            business-aligned.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -1118,7 +1118,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                         <img src="<?= ASSET_URL;?>img/service-3.png" class="w-100"/>
                             <div class="content py-4">
                                 <h4>Monetize your data with AI-powered insights</h4>
-                                <p style="font-size:14px;">Leverage advanced analytics and AI/ML models to turn raw data into actionable insights, create new revenue streams, streamline operations, and gain a sustainable competitive edge..</p>
+                                <p style="font-size:14px;">Leverage advanced analytics and AI/ML models to turn raw data into actionable insights, create new revenue streams, streamline operations, and gain a sustainable competitive edge.</p>
 
                             
                             </div>
@@ -2024,7 +2024,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                         </div>
                        <div class="content">
                          <h3>SmiloData has been a game-changer for our business</h3>
-                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth..</p>
+                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth.</p>
 
                          <h6 class="author mt-2">Deuan Shane</h6>
                          <p>VP Product @ Esnnco</p>
@@ -2047,7 +2047,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                         </div>
                        <div class="content">
                          <h3>SmiloData has been a game-changer for our business</h3>
-                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth..</p>
+                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth.</p>
 
                          <h6 class="author mt-2">Deuan Shane</h6>
                          <p>VP Product @ Esnnco</p>
@@ -2070,7 +2070,7 @@ if(strlen($GLOBALS['_GET']['v1']))
                         </div>
                        <div class="content">
                          <h3>SmiloData has been a game-changer for our business</h3>
-                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth..</p>
+                         <p class="mt-4">Working with SmiloData has been a game-changer for our business. Their expertise in developing intelligent customer insights helped us deeply understand our audience, refine our strategies, and optimize our sales funnel. As a result, we saw a significant improvement in our sales conversion rates. Their data-driven approach and seamless execution made all the difference. Highly recommend SmiloData to any business looking to leverage data for growth.</p>
 
                          <h6 class="author mt-2">Deuan Shane</h6>
                          <p>VP Product @ Esnnco</p>
